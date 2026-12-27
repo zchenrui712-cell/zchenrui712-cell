@@ -2,7 +2,7 @@
 
 **Dalyell Scholar · University of Sydney · 2027 cohort**
 
-Electrical engineering student at the University of Sydney. I work on projects in neuromorphic computing, embedded robotics and aircraft identification.
+Electrical engineering student at the University of Sydney. I work on projects in neuromorphic computing, embedded robotics and computational photography.
 
 [Personal portfolio](https://zchenrui712-cell.github.io/)
 
@@ -17,6 +17,18 @@ I used a 15-image MNIST pilot and an 80-image follow-up to compare class separat
 | [![Five handwritten examples of each of digits 1, 2 and 3](https://raw.githubusercontent.com/zchenrui712-cell/nwn-ssp/main/assets/research/mnist-pilot-inputs.png)](https://zchenrui712-cell.github.io/nwn.html) | [![Raw pixels scored 0.0195 and the four readout features scored −0.0367](https://raw.githubusercontent.com/zchenrui712-cell/nwn-ssp/main/assets/research/silhouette-comparison.png)](https://zchenrui712-cell.github.io/nwn.html#results) |
 
 [Study write-up](https://zchenrui712-cell.github.io/nwn.html) · [Research figures and analysis code](https://github.com/zchenrui712-cell/nwn-ssp#study-figures)
+
+## SkyTrace Optics · Computational photography
+
+I built **[SkyTrace Optics](https://zchenrui712-cell.github.io/skytrace-optics/)** as an independent extension of [SkyTrace Live](https://github.com/zchenrui712-cell/skytrace-live), the aircraft identification prototype my team took to the Final Four at SYNCS HACK 2026. I use aircraft dimensions, camera geometry and relative motion to plan a photograph before the plane arrives.
+
+<!-- optics:start -->
+**v0.2** · [Latest update](https://github.com/zchenrui712-cell/zchenrui712-cell.github.io/commit/3a6d4a422699f59b133ad59d4cb59f065b5e9d34)
+
+Estimate how much of the frame an aircraft will fill, compare shutter speeds and log field observations for CSV export.
+<!-- optics:end -->
+
+[Try the optical engine](https://zchenrui712-cell.github.io/skytrace-optics/#engine) · [Project background](https://zchenrui712-cell.github.io/skytrace.html) · [Source code](https://github.com/zchenrui712-cell/zchenrui712-cell.github.io/tree/main/skytrace-optics)
 
 ## Selected awards and distinctions
 
