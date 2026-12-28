@@ -23,9 +23,9 @@ I used a 15-image MNIST pilot and an 80-image follow-up to compare class separat
 I built **[SkyTrace Optics](https://zchenrui712-cell.github.io/skytrace-optics/)** as an independent extension of [SkyTrace Live](https://github.com/zchenrui712-cell/skytrace-live), the aircraft identification prototype my team took to the Final Four at SYNCS HACK 2026. I use aircraft dimensions, camera geometry and relative motion to plan a photograph before the plane arrives.
 
 <!-- optics:start -->
-**v0.5** · [Latest update](https://github.com/zchenrui712-cell/zchenrui712-cell.github.io/commit/a45fd0a1ecc3c30057abfab0e3694cf56435dff4)
+**v0.6** · [Latest update](https://github.com/zchenrui712-cell/zchenrui712-cell.github.io/commit/ba204263dfc58124fcb6bdeb7334ccdd68be3924)
 
-Compare cameras, lenses, crops and teleconverters for the same shot. Plan framing and motion blur, then check real photos in Photo Lab.
+Plan a long-range shot, compare camera setups and track local movement across a burst of images. Burst Lab runs in the browser and pairs field measurements with temperature readings.
 <!-- optics:end -->
 
 [Try the optical engine](https://zchenrui712-cell.github.io/skytrace-optics/#engine) · [Project background](https://zchenrui712-cell.github.io/skytrace.html) · [Source code](https://github.com/zchenrui712-cell/zchenrui712-cell.github.io/tree/main/skytrace-optics)
