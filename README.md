@@ -23,9 +23,9 @@ I used a 15-image MNIST pilot and an 80-image follow-up to compare class separat
 I built **[SkyTrace Optics](https://zchenrui712-cell.github.io/skytrace-optics/)** as an independent extension of [SkyTrace Live](https://github.com/zchenrui712-cell/skytrace-live), the aircraft identification prototype my team took to the Final Four at SYNCS HACK 2026. I use aircraft dimensions, camera geometry and relative motion to plan a photograph before the plane arrives.
 
 <!-- optics:start -->
-**v0.3** · [Latest update](https://github.com/zchenrui712-cell/zchenrui712-cell.github.io/commit/16ecf60d97e50e19efd10e1024ab447efe55f730)
+**v0.4** · [Latest update](https://github.com/zchenrui712-cell/zchenrui712-cell.github.io/commit/7d0cc63c764a443ca6bdf9a54e4e75f3b78990d1)
 
-Compare 24 hours of weather for heat haze risk, plan framing and motion blur, and test the estimates against your own field observations.
+Compare detail in two photos, read EXIF settings locally and log measurements alongside heat haze estimates, framing and motion blur.
 <!-- optics:end -->
 
 [Try the optical engine](https://zchenrui712-cell.github.io/skytrace-optics/#engine) · [Project background](https://zchenrui712-cell.github.io/skytrace.html) · [Source code](https://github.com/zchenrui712-cell/zchenrui712-cell.github.io/tree/main/skytrace-optics)
